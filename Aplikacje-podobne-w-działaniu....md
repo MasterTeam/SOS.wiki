@@ -1,0 +1,1 @@
+Przeglądając sieć nie udało się znaleźć aplikacji która działałaby jak ta wymyślona przez nas. Oczywiście aplikacja przydatna może być jedynie dla wybranego grona osób zainteresowanych (radioamatorzy itd.) co nie zmiania tego, że jest czymś nowym albo po prostu ciekawą zabawą (dla nie używających i nie korzystających z kodu Morse'a). 
